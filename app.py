@@ -441,7 +441,7 @@ with tab_flujos:
             """)
             st.warning("### 📉 Implicación")
             st.markdown("""
-            Se necesitan **10,000 kg de plantas** para producir **1 kg de carnívoro**.
+            Se necesitan **10,000 kg de plantas** para producir **10 kg de consumidor terciario**.
             Por eso las pirámides tróficas son más anchas en la base.
             """)
 
