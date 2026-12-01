@@ -463,10 +463,10 @@ with tab_flujos:
             """)
             st.info("### 🌱 Productividad Primaria")
             st.markdown("""
-            El proceso de producción
-            • Captura de carbono (Fotosíntesis): Los organismos autótrofos absorben dióxido de carbono (CO₂) de la atmósfera o disuelto en el agua. Utilizan la energía solar para transformarlo en glucosa y otros compuestos orgánicos que forman su estructura.
-            • Producción Primaria Bruta (PPB): Es la cantidad total de carbono que los productores fijan mediante la fotosíntesis. A nivel global, las plantas terrestres y los océanos capturan aproximadamente 210 a 220 GtC al año en este paso inicial.
-            • Producción Primaria Neta (PPN): Las plantas consumen cerca de la mitad de esa energía en su propia respiración celular(R). El carbono restante se convierte en nueva biomasa (hojas, troncos, raíces o células de fitoplancton), sumando un aproximado de 100 a 110 GtC anuales repartidos casi en partes iguales entre ecosistemas terrestres y marinos.
+            El proceso de producción.
+            - **Captura de carbono (Fotosíntesis)**: Los organismos autótrofos absorben dióxido de carbono (CO₂) de la atmósfera o disuelto en el agua. Utilizan la energía solar para transformarlo en glucosa y otros compuestos orgánicos que forman su estructura.
+            - **Producción Primaria Bruta (PPB)**: Es la cantidad total de carbono que los productores fijan mediante la fotosíntesis. A nivel global, las plantas terrestres y los océanos capturan aproximadamente 210 a 220 GtC al año en este paso inicial.
+            - **Producción Primaria Neta (PPN)**: Las plantas consumen cerca de la mitad de esa energía en su propia respiración celular(R). El carbono restante se convierte en nueva biomasa (hojas, troncos, raíces o células de fitoplancton), sumando un aproximado de 100 a 110 GtC anuales repartidos casi en partes iguales entre ecosistemas terrestres y marinos.
 
             """)
             st.warning("### ⚖️ Equilibrio Ecológico")
