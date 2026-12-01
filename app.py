@@ -28,7 +28,7 @@ IMAGENES = {
     "ecosistema": "ecosistema.jpg",
     "cadena_trofica": "cadena_trofica.webp",
     "biomasa_productividad": "biomasa_productividad.webp",
-    "biomasa_productividad2": "biomasa_productividad2.jpg",
+    "biomasa_productividad2": "biomasa_productividad2.png",
     "biomasa_productividad3": "biomasa_productividad3.jpg",
     "ciclo_carbono": "ciclo_carbono.webp",
     "ciclo_nitrogeno": "ciclo_nitrogeno.webp",
