@@ -30,9 +30,9 @@ IMAGENES = {
     "biomasa_productividad": "biomasa_productividad.webp",
     "biomasa_productividad2": "biomasa_productividad2.jpg",
     "biomasa_productividad3": "biomasa_productividad3.jpg",
-    "ciclo_carbono": "ciclo_carbono.png",
-    "ciclo_nitrogeno": "ciclo_nitrogeno.png",
-    "ciclo_fosforo": "ciclo_fosforo.png"
+    "ciclo_carbono": "ciclo_carbono.webp",
+    "ciclo_nitrogeno": "ciclo_nitrogeno.webp",
+    "ciclo_fosforo": "ciclo_fosforo.jpg"
 }
 
 # --- BANCO DE PREGUNTAS ---
